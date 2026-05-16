@@ -1,0 +1,16 @@
+{
+  "name": "crunchyroll-skipper",
+  "version": "1.0.0",
+  "description": "Chrome extension to auto-skip Recap, Intro, and Outro on Crunchyroll",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "pnpm typecheck && esbuild src/content.ts src/popup.ts --outdir=dist --format=iife --target=es2022 --sourcemap",
+    "watch": "esbuild src/content.ts src/popup.ts --outdir=dist --format=iife --target=es2022 --sourcemap --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.1.42",
+    "esbuild": "0.28.0",
+    "typescript": "6.0.3"
+  }
+}
